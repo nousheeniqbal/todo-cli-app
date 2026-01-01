@@ -25,21 +25,21 @@ description: "Task list template for feature implementation"
 - **Mobile**: `api/src/`, `ios/src/` or `android/src/`
 - Paths shown below assume single project - adjust based on plan.md structure
 
-<!-- 
+<!--
   ============================================================================
   IMPORTANT: The tasks below are SAMPLE TASKS for illustration purposes only.
-  
+
   The /sp.tasks command MUST replace these with actual tasks based on:
   - User stories from spec.md (with their priorities P1, P2, P3...)
   - Feature requirements from plan.md
   - Entities from data-model.md
   - Endpoints from contracts/
-  
+
   Tasks MUST be organized by user story so each story can be:
   - Implemented independently
   - Tested independently
   - Delivered as an MVP increment
-  
+
   DO NOT keep these sample tasks in the generated tasks.md file.
   ============================================================================
 -->
@@ -192,6 +192,19 @@ Examples of foundational tasks (adjust based on your project):
 - All tests for a user story marked [P] can run in parallel
 - Models within a story marked [P] can run in parallel
 - Different user stories can be worked on in parallel by different team members
+
+---
+
+## Constitution Compliance Check
+
+*GATE: Must pass before task execution*
+
+- [ ] All tasks follow minimalist design principles (YAGNI)
+- [ ] Implementation maintains CLI-only interface approach
+- [ ] Test-first approach is planned (TDD mandatory)
+- [ ] In-memory data management approach confirmed
+- [ ] Type safety and error handling requirements addressed
+- [ ] Clean code architecture practices maintained
 
 ---
 
